@@ -46,3 +46,7 @@ ORDER BY EnrollmentDate DESC;
 --Limit result using TOP
 SELECT TOP 5 * FROM Students
 ORDER BY Age DESC;
+
+--filter by Grade and City
+SELECT * FROM Students
+WHERE Grade = 'A' AND City = 'Salem';
